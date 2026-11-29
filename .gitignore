@@ -14,6 +14,20 @@ __pycache__/
 !/docs/visual-parity/forged-ui/battle-style-side-by-side.png
 !/docs/visual-parity/forged-ui/overlays/battle-normal-50-overlay.png
 
+# Keep raw evidence captures local; keep only the curated representative frames.
+/docs/superpowers/evidence/hpa-477/*.png
+!/docs/superpowers/evidence/hpa-477/city15-crownspire-iphone16.png
+!/docs/superpowers/evidence/hpa-477/city15-crownspire-ruined-iphone16.png
+/evidence/hpa-672/*/*.png
+!/evidence/hpa-672/iphone-17/hpa672-02-kingdom-ascend-armed.png
+!/evidence/hpa-672/iphone-17/hpa672-05-kingdom-renown-armory-lv2.png
+/evidence/hpa-812/*.png
+/evidence/hpa-812/round2/*.png
+!/evidence/hpa-812/conquest-icons-mockup-followup.png
+!/evidence/hpa-812/map-scout-mockup-followup.png
+!/evidence/hpa-812/two-rail-live-dense.png
+!/evidence/hpa-812/two-rail-live-early.png
+
 # Put raw simulator captures and reports in verification-output/ or a generated subfolder.
 /verification-output/
 /test-results/

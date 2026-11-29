@@ -8,12 +8,15 @@ Real-routing Ascension flow screenshots from the seeded DEBUG
 `PyxisUITests/testHPA672AscensionFlowEvidence` — one run per device:
 
 ```
+mkdir -p verification-output/hpa-672
 xcodebuild test -project Pyxis.xcodeproj -scheme Pyxis \
   -destination 'platform=iOS Simulator,id=<UDID>' \
   -only-testing:PyxisUITests/PyxisUITests/testHPA672AscensionFlowEvidence \
-  -parallel-testing-enabled NO -resultBundlePath <bundle>.xcresult
-xcrun xcresulttool export attachments --path <bundle>.xcresult \
-  --output-path <dir>
+  -parallel-testing-enabled NO \
+  -resultBundlePath verification-output/hpa-672/<device>.xcresult
+xcrun xcresulttool export attachments \
+  --path verification-output/hpa-672/<device>.xcresult \
+  --output-path verification-output/hpa-672/<device>-attachments
 ```
 
 | Directory | Device | Viewport (pt) |
