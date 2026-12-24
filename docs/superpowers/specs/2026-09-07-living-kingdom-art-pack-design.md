@@ -1,5 +1,7 @@
 # Living Kingdom Anime Asset Pack Design
 
+> Archived evidence: generated screenshots referenced below are available at [the pre-cleanup revision](https://github.com/cwchanap/Pyxis/tree/680bdb8cbd53b49fbee1a35ddfee52663c02a0f7/docs/visual-parity/forged-ui); source mockups remain in the current tree.
+
 ## Status
 
 Planning contract for **HPA-479**. This remains the single asset-production PR for the ticket. HPA-479 owns image/animation authoring, corrected visual references, and the minimum DEBUG/test tooling needed to make those assets reproducible and continuously validated. **Shipping runtime integration stays in HPA-478.**
