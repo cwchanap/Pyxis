@@ -1,5 +1,7 @@
 # Living Kingdom Anime Asset Pack Implementation Plan
 
+> Archived evidence: generated screenshots referenced below are available at [the pre-cleanup revision](https://github.com/cwchanap/Pyxis/tree/680bdb8cbd53b49fbee1a35ddfee52663c02a0f7/docs/visual-parity/forged-ui); source mockups remain in the current tree.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Produce the HPA-479 Living Kingdom anime-fantasy fortress, battlefield-treatment, transition-FX, living-map, and corrected-reference pack with CI-protected asset geometry and reproducible DEBUG capture tooling, without changing shipping gameplay/runtime behavior.
