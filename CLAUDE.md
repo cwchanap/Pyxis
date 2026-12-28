@@ -33,7 +33,7 @@ Lint (config in `.swiftlint.yml`; `file_length`, `function_body_length`, `identi
 swiftlint lint
 ```
 
-CI (`.github/workflows/ci.yml`, runs on push to `main` + PRs) has three jobs: **Build & Lint** (SwiftLint + build), **Unit Test & Codecov** (`-only-testing:PyxisTests` with coverage uploaded via `tools/xccov-to-lcov.rb`), and **UI Test** (`-only-testing:PyxisUITests`). It targets the iPhone 17 simulator and `latest-stable` Xcode — use whatever simulator is available locally.
+CI (`.github/workflows/ci.yml`, runs on push to `main` + PRs) has three jobs: **Build & Lint** (SwiftLint + build), **Unit Test & Codecov** (`-only-testing:PyxisTests` with coverage uploaded via `tools/xccov-to-lcov.rb`), and **UI Test** (`-only-testing:PyxisUITests`, on `main` and manual runs only). It targets the iPhone 17 simulator and `latest-stable` Xcode — use whatever simulator is available locally.
 
 ### Running Tests (preferred: XcodeBuildMCP, fallback: xcodebuild)
 

@@ -12,7 +12,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  # Each push to main gets its own group, so a later push never cancels or replaces its heavy tests.
+  group: ${{ github.workflow }}-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
   cancel-in-progress: true
 
 env:
@@ -174,7 +175,8 @@ jobs:
           if-no-files-found: ignore
 
   ui-test:
-    if: ${{ github.event_name != 'pull_request' || github.event.pull_request.draft == false }}
+    # Heavy: runs on every push to main and on manual runs, not on pull requests.
+    if: ${{ github.event_name != 'pull_request' }}
     name: UI Test
     runs-on: macos-26
     timeout-minutes: 40
